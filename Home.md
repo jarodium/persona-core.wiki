@@ -4,7 +4,7 @@
 
 As for keeping the system secure, a Persona Core Box must obey some basic protocols.
 
-- No data from information is allowed, otherwise requested by the owner of the Home.
+- No data from outside is allowed, otherwise requested by the owner of the Home.
 
 Case 1 ( Healthcare & Medical Assistance )
 
