@@ -1,7 +1,6 @@
 # Progress Report
 
 E-id component
-
 * Interaction with the Smart Card Reader 
     * Getting the Address and Identity data ( _done_ )
     * Getting the Certificates
@@ -11,6 +10,7 @@ E-id component
     * Keep track of card in / card out ( _done_ )
     * Requesting Pin for Address ( _done_ )
     * Requesting Pin for Identity ( _done_ )
+
 
 Privacy component
 
