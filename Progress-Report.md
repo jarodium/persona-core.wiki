@@ -14,4 +14,5 @@ E-id component
 
 Privacy component
 
-    * Setting up Privacy Settings via Web Front-End
+* Setting up Privacy Protocol and Service
+* Setting up Privacy Settings via Web Front-End
